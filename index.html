@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HJN MOTORS | Luxury Car Marketplace Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container header-inner">
+      <a class="brand" href="#home">HJN MOTORS</a>
+      <nav class="nav-links">
+        <a href="#inventory">Inventory</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="cta-button" href="#inventory">Shop Cars</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Kenya’s Elite Auto Destination</span>
+          <h1>HJN MOTORS — Luxury Cars, Bold Performance, Kenyan Prestige.</h1>
+          <p>Curated supercars, premium SUVs, and executive sedans for Nairobi’s billionaires. Browse KES pricing, secure vehicle concierge, and enjoy fast, data-driven recommendations.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#inventory">Explore Inventory</a>
+            <a class="button secondary" href="#contact">Request a Personal Buyer</a>
+          </div>
+          <div class="hero-highlights">
+            <div>
+              <strong>VIP Concierge</strong>
+              <p>Personal buying, inspection, and delivery.</p>
+            </div>
+            <div>
+              <strong>Guaranteed KES Pricing</strong>
+              <p>Transparent costs for Kenyan luxury buyers.</p>
+            </div>
+            <div>
+              <strong>Nationwide Delivery</strong>
+              <p>From Nairobi to Mombasa and beyond.</p>
+            </div>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span>Trusted by</span>
+              <strong>580+</strong>
+              <p>high-net-worth clients across East Africa</p>
+            </div>
+            <div>
+              <span>Delivery</span>
+              <strong>48-72 hrs</strong>
+              <p>from Nairobi showroom to estate gates</p>
+            </div>
+            <div>
+              <span>Inspection</span>
+              <strong>100%</strong>
+              <p>vetted cars with detailed condition reports</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1544829099-b9a0e3421ec4?auto=format&fit=crop&w=900&q=80" alt="Luxury sports car" />
+            <div class="hero-card-label">Nairobi Delivery & VIP Inspection</div>
+          </div>
+          <div class="hero-stat">
+            <span>240+</span>
+            <p>Premium vehicles available in KES</p>
+          </div>
+          <div class="hero-stat accent">
+            <span>97%</span>
+            <p>Satisfied high-net-worth buyers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-strip">
+      <div class="container feature-grid">
+        <article>
+          <h3>Exclusive Collection</h3>
+          <p>Rare imports and luxury editions sourced for discerning Kenyan clientele.</p>
+        </article>
+        <article>
+          <h3>Fast, Secure Financing</h3>
+          <p>Seamless KES payments, asset management plans, and bespoke delivery across Kenya.</p>
+        </article>
+        <article>
+          <h3>Concierge Service</h3>
+          <p>Private viewings, VIP transport, and nationwide inspection before purchase.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="inventory-section" id="inventory">
+      <div class="container section-header">
+        <span class="eyebrow">Inventory</span>
+        <h2>Browse Our Current Car Showcase</h2>
+        <p>Search elite cars by make, price, fuel type, and location. HJN MOTORS delivers luxury anywhere in Kenya.</p>
+      </div>
+
+      <div class="container filter-panel">
+        <div class="filter-row">
+          <input id="searchInput" type="text" placeholder="Search by make, model or year" />
+          <select id="fuelFilter">
+            <option value="">Fuel type</option>
+            <option value="Petrol">Petrol</option>
+            <option value="Diesel">Diesel</option>
+            <option value="Hybrid">Hybrid</option>
+            <option value="Electric">Electric</option>
+          </select>
+          <select id="locationFilter">
+            <option value="">Location</option>
+            <option value="Nairobi">Nairobi</option>
+            <option value="Mombasa">Mombasa</option>
+            <option value="Nakuru">Nakuru</option>
+            <option value="Kisumu">Kisumu</option>
+          </select>
+          <select id="priceFilter">
+            <option value="">Price range</option>
+            <option value="0-10000000">Up to KES 10M</option>
+            <option value="10000001-25000000">KES 10M - 25M</option>
+            <option value="25000001-50000000">KES 25M - 50M</option>
+            <option value="50000001-999999999">Above KES 50M</option>
+          </select>
+          <button id="resetFilter" class="button secondary">Reset filters</button>
+        </div>
+      </div>
+
+      <div class="container cards-grid" id="carCards"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-header">
+          <span class="eyebrow">About HJN MOTORS</span>
+          <h2>Luxury vehicles chosen for your success and prestige.</h2>
+          <p>HJN MOTORS combines world-class sourcing with Kenyan convenience. From Nairobi roads to coastal estates, every vehicle is vetted, priced in Kenyan shillings, and supported by elite delivery operations.</p>
+        </div>
+        <div class="about-grid">
+          <div class="glass-stat">
+            <div class="stat-number">150+</div>
+            <p>Vehicles ready for inspection</p>
+          </div>
+          <div class="glass-stat">
+            <div class="stat-number">30</div>
+            <p>Days to private delivery nationwide</p>
+          </div>
+          <div class="glass-stat">
+            <div class="stat-number">175</div>
+            <p>Personalized consultations served</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Process</span>
+          <h2>How HJN MOTORS works for elite buyers</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="process-number">01</div>
+            <h3>Discover</h3>
+            <p>Browse the finest cars from our Nairobi showroom or request an exclusive search for a rare model.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-number">02</div>
+            <h3>Inspect</h3>
+            <p>Arrange a private inspection or receive a detailed media package before purchase.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-number">03</div>
+            <h3>Secure</h3>
+            <p>Complete payment in KES with secure transfer options, title support, and registration assistance.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-number">04</div>
+            <h3>Deliver</h3>
+            <p>Nationwide door-to-door delivery with VIP handling and dedicated customer support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-copy">
+            <span class="eyebrow">Contact</span>
+            <h2>Speak with the HJN MOTORS concierge.</h2>
+            <p>Whether you're sourcing a limited-run supercar or consolidating a luxury fleet, our team is ready to assist with tailored recommendations.</p>
+            <div class="contact-info">
+              <div class="info-card glass-card">
+                <strong>Location</strong>
+                <p>Nairobi, Kenya</p>
+              </div>
+              <div class="info-card glass-card">
+                <strong>Email</strong>
+                <p>contact@hjnmotors.co.ke</p>
+              </div>
+              <div class="info-card glass-card">
+                <strong>Phone</strong>
+                <p>+254 700 000 000</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form glass-card" id="contactForm">
+            <label>
+              Full name
+              <input type="text" id="nameField" placeholder="Your full name" required />
+            </label>
+            <label>
+              Email address
+              <input type="email" id="emailField" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Phone number
+              <input type="tel" id="phoneField" placeholder="+254 700 000 000" required />
+            </label>
+            <label>
+              Message
+              <textarea id="messageField" rows="5" placeholder="Tell us what you are looking for" required></textarea>
+            </label>
+            <button class="button primary" type="submit">Request Consultation</button>
+            <p class="form-success" id="formSuccess">Thank you! Your request has been submitted and our concierge will contact you shortly.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 HJN MOTORS. Excellence in Kenyan luxury car sales.</p>
+      <p>Nairobi | Mombasa | Nakuru | Kisumu</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
